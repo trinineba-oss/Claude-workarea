@@ -125,6 +125,7 @@ licence page before importing, and credit CC-BY / CC-BY-SA work in the matching 
 | Particles, UI, input prompts, sound effects | Kenney packs (kenney.nl) | CC0 |
 | Camera look-ahead, shake, zones | Phantom Camera (Godot addon) | MIT |
 | Enemy AI (patrol, alert, flee fire, fetch weapon) | LimboAI (Godot addon) | MIT |
+| Pixel effects toolkit (owner's pick, for later) | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | Not reviewed yet: check the licence and what it does before using |
 
 ## To do
 
